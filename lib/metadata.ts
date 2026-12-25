@@ -10,6 +10,10 @@ export const pageDetails = {
     title: "All Episodes",
     description: "Browse every full-length Deep Drinks interview and panel, newest first. Watch on YouTube or listen to available episodes on Apple Podcasts and Spotify.",
   },
+  "/intro": {
+    title: "Inside the Deep Drinks Intro",
+    description: "David McDonald unpacks the eight scenes in the Deep Drinks intro, from a duck in Plato’s cave to the 96 drinks hidden behind the scribes.",
+  },
   "/about/david": {
     title: "About David McDonald",
     description: "Meet David McDonald, former Pentecostal youth pastor and host of Deep Drinks. Read his story and watch his interviews with Jubilee Dawn and Harmonic Atheist.",
@@ -87,14 +91,18 @@ export function pageMetadata(path: PagePath): Metadata {
   const page = pageDetails[path];
   const title = path === "/" ? page.title : `${page.title} | ${SITE.title}`;
   const url = absoluteUrl(path);
-  const photo = path.startsWith("/about/david") ? profilePhoto : studioPhoto;
+  const photo = path === "/intro" ? {
+    url: absoluteUrl("/images/intro/scene-1.webp"),
+    width: 1920, height: 1080, type: "image/webp",
+    alt: "A basket-hatted musician and a man on a stack of books flank two golden rings of eyes.",
+  } : path.startsWith("/about/david") ? profilePhoto : studioPhoto;
   return {
     title: { absolute: title },
     description: page.description,
     robots: { index: true, follow: true, "max-image-preview": "large" },
     alternates: { canonical: url },
     openGraph: {
-      type: path === "/about/david" ? "profile" : "website",
+      type: path === "/about/david" ? "profile" : path === "/intro" ? "article" : "website",
       siteName: SITE.title,
       locale: "en_AU",
       title,

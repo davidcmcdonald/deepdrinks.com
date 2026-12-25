@@ -11,6 +11,7 @@ import Glyph from "./Glyph";
 const groups = {
   About: [
     { href: "/#about", label: "About the show", icon: "audio" },
+    { href: "/intro", label: "Inside the intro", icon: "play" },
     { href: "/about/david", label: "About David", icon: "person" },
   ],
   Resources: [
