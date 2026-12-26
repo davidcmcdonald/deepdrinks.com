@@ -12,6 +12,9 @@ const shelves = [11, 10, 11, 10, 11, 11, 10, 11].map(count =>
 const locations = shelves.flatMap((xs, row) =>
   xs.map(x => ({ x, y: 230 + row * 225, shelf: row + 1 })));
 const image = "/images/intro/cabinet.webp";
+function timeLabel(seconds: number) {
+  return new Date(seconds * 1000).toISOString().slice(seconds >= 3600 ? 11 : 14, 19);
+}
 
 export default function Cabinet() {
   const [selected, select] = useState(0);
@@ -26,7 +29,7 @@ export default function Cabinet() {
       <div className={css.shelfIntro}>
         <p className={css.kicker}>Behind the scribes</p>
         <h2 id="shelf-title">What’s on the shelf?</h2>
-        <p>I revisited the covers of the first 125 episodes and arranged these 96 drinks in order of their first appearance. You’ll find raspberry leaf tea on the top shelf and hot chocolate on the eighth.</p>
+        <p>These 96 miniatures follow the covers of the first 125 episodes. Occasionally a guest changed their mind between choosing a drink and recording the interview.</p>
         <p>Select a drink to find its episode.</p>
       </div>
       <div className={css.shelves}>
@@ -59,9 +62,10 @@ export default function Cabinet() {
             <div aria-live="polite" aria-atomic="true">
               <small>Shelf {shelf} &nbsp; / &nbsp; {selected + 1} of {drinks.length}</small>
               <h3>{drink.name}</h3>
-              <a href={"https://www.youtube.com/watch?v=" + drink.videoId} target="_blank" rel="noreferrer">
-                Watch episode {drink.episode} <Glyph name="out" />
+              <a href={"https://www.youtube.com/watch?v=" + drink.videoId + (drink.at ? "&t=" + drink.at + "s" : "")} target="_blank" rel="noreferrer">
+                Episode {drink.episode}{drink.at ? " · " + timeLabel(drink.at) : " · Cover only"} <Glyph name="out" />
               </a>
+              <p className={css.drinkNote} data-drink-note="">{drink.note}</p>
             </div>
             <div className={css.arrows}>
               <button type="button" aria-label="Previous drink" onClick={() => step(-1)}><Glyph name="left" /></button>
@@ -69,7 +73,7 @@ export default function Cabinet() {
             </div>
           </div>
         </div>
-        <p className={css.small}>I grouped unlabelled drinks by glass shape, colour and garnish. Some identifications are tentative, and the covers don’t tell us who chose each drink.</p>
+        <p className={css.small}>A timestamp takes you to the conversation. Some brands come from the artwork. The four wooden panels on the bottom two shelves are part of the cabinet.</p>
       </div>
     </div>
   </aside>;

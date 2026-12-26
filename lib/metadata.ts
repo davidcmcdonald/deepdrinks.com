@@ -16,7 +16,7 @@ export const pageDetails = {
   },
   "/about/2027-intro": {
     title: "Inside the 2027 Deep Drinks Intro",
-    description: "David McDonald unpacks the eight scenes in the Deep Drinks intro, from a duck in Plato’s cave to the 96 drinks hidden behind the scribes.",
+    description: "David explores the questions, memories and conversations behind the eight scenes of the 2027 Deep Drinks intro.",
   },
   "/about/david/headshots": {
     title: "David McDonald Headshots",
