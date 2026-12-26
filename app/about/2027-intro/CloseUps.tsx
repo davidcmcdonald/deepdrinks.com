@@ -6,6 +6,9 @@ import { framePath, scenes } from "./scenes";
 import css from "./intro.module.css";
 
 function Crop({ item, index }: { item: Detail; index: number }) {
+  if (item.cutout) return <span className={css.round} data-cutout={item.cutout} aria-hidden="true">
+    <img src={"/images/intro/" + item.cutout + ".png"} loading="lazy" alt="" />
+  </span>;
   const [x, y, size] = item.crop;
   return <span className={css.round} aria-hidden="true">
     <img src={item.book ? "/images/intro/book.webp" : framePath(index)} loading="lazy" alt=""

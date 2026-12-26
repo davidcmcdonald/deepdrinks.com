@@ -1,4 +1,4 @@
-export const videoId = "wfJdYn5BpfQ";
+export const videoId = "-R-GxUhKX-E";
 
 export const scenes = [
   {
@@ -23,7 +23,7 @@ export const scenes = [
     time: "0:06", name: "The copyists",
     art: ["copy", "scribe"],
     detail: "A scribe and his scroll declaring the animal to be a bunny.",
-    frame: "At a writing desk by the harbour, a scribe copies the bunny verdict. A serpent flies behind the pillars and a cabinet is packed with drinks.",
+    frame: "At a writing desk by the harbour, a scribe copies the bunny verdict. A serpent flies behind the pillars and the top eight shelves hold 96 drinks. Two shelves remain empty.",
   },
   {
     time: "0:08", name: "Apollo",
