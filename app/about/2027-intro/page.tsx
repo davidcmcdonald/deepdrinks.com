@@ -46,7 +46,7 @@ export default function IntroPage() {
         <Link href="/about#show" className={css.kicker}>About the show</Link>
         <h1>Inside the <br/>intro<span>.</span></h1>
         <p className={css.deck}>The opening lasts 21 seconds. Some of these questions have been with me for most of my life.</p>
-        <p className={css.byline}>By <Link href="/about#david">David McDonald</Link><span>6 min read</span></p>
+        <p className={css.byline}>By <Link href="/about#david">David McDonald</Link><span>9 min read</span></p>
       </div>
       <Film />
     </header>
@@ -87,7 +87,7 @@ export default function IntroPage() {
         <p>I was going for “1 John vibes”. The scribe borrows his closing words from <a href="https://www.biblegateway.com/passage/?search=1+John+2%3A4&amp;version=KJV">1 John 2:4</a> in the King James Version.</p>
         <p>What happened to the person who saw a duck? In a single sentence, a disagreement about what we see has become an accusation of dishonesty.</p>
         <p>I understand the practical appeal of a shared interpretation. It gives a religious community something to teach its children and a basis for deciding how to live together. But where does that leave the person who reads the same text, takes it just as seriously and still sees a duck?</p>
-        <p>Through the arches, Jesus is teaching his disciples from a boat. I’ve put the Sea of Galilee beside the harbour of Alexandria and sent the Rainbow Serpent across the sky. On the desk is my favourite whisky, Lagavulin 16.</p>
+        <p>Through the arches, Jesus is teaching from a boat. I’ve put the Sea of Galilee beside the harbour of Alexandria and sent the Rainbow Serpent across the sky. On the desk is my favourite whisky, Lagavulin 16.</p>
       </Scene>
 
       <Cabinet />

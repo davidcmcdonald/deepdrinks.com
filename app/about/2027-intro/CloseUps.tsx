@@ -20,7 +20,7 @@ function Crop({ item, index }: { item: Detail; index: number }) {
 function Caption({ item }: { item: Detail }) {
   return <span className={css.detailText}>
     <strong>{item.source ? <a href={item.source}>{item.name}</a> : item.name}</strong>
-    <span>{item.text}</span>
+    <span>{item.text.split("*").map((part, i) => i % 2 ? <em key={i}>{part}</em> : part)}</span>
   </span>;
 }
 
@@ -28,17 +28,33 @@ export default function CloseUps({index}: {index: number}) {
   const items = details[index];
   const panel = useRef<HTMLDialogElement>(null);
   const [active, select] = useState<number | null>(null);
-  const step = (n: number) => select(a => ((a ?? 0) + n + items.length) % items.length);
+  const step = (n: number) => {
+    panel.current?.querySelector<HTMLElement>("[data-focus-image]")?.scrollTo(0, 0);
+    select(a => ((a ?? 0) + n + items.length) % items.length);
+  };
+  const featured = 3;
+  function card(item: Detail, i: number) {
+    return <li key={item.name}>
+      <button className={css.lens} type="button" aria-label={"Enlarge " + item.name} aria-haspopup="dialog"
+        onClick={()=> { select(i); panel.current?.showModal(); }}>
+        <Crop item={item} index={index} />
+      </button>
+      <Caption item={item} />
+    </li>;
+  }
   return <div className={css.detailGroup} data-closeups={index}>
     <ul className={css.details} aria-label={"Details from " + scenes[index].name}>
-      {items.map((item,i) => <li key={item.name}>
-        <button className={css.lens} type="button" aria-label={"Enlarge " + item.name} aria-haspopup="dialog"
-          onClick={()=> { select(i); panel.current?.showModal(); }}>
-          <Crop item={item} index={index} />
-        </button>
-        <Caption item={item} />
-      </li>)}
+      {items.slice(0, featured).map(card)}
     </ul>
+    {items.length > featured && <details className={css.more}>
+      <summary>
+        <span>Show {items.length - featured} more details</span>
+        <span>Show fewer details</span>
+      </summary>
+      <ul className={css.details} aria-label={"More details from " + scenes[index].name}>
+        {items.slice(featured).map((item,i) => card(item, i + featured))}
+      </ul>
+    </details>}
     <dialog ref={panel} className={css.loupe} aria-label={"Close-ups from " + scenes[index].name}
       onClose={()=>select(null)} onClick={e=>{
         if (e.target === e.currentTarget || (e.target as HTMLElement).closest("a")) panel.current?.close();
@@ -52,7 +68,7 @@ export default function CloseUps({index}: {index: number}) {
           <button type="button" aria-label="Close detail" onClick={()=>panel.current?.close()}>Close ×</button>
         </div>
         <div className={css.magnified} data-focus-image="" aria-live="polite" aria-atomic="true">
-          {active !== null && <><Crop item={items[active]} index={index} /><Caption item={items[active]} /></>}
+          {active !== null && <><Crop key={active} item={items[active]} index={index} /><Caption item={items[active]} /></>}
         </div>
         <div className={css.modalBar}>
           <button type="button" onClick={()=>step(-1)}>← Previous</button>
