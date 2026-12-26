@@ -6,7 +6,7 @@ export type Detail = {
   crop: [number, number, number];
   source?: string;
   book?: boolean;
-  cutout?: "dharma" | "ivory" | "scarab" | "fossil" | "bubbles" | "shelves";
+  cutout?: "dharma" | "ivory" | "scarab" | "fossil" | "bubbles";
 };
 
 // The first row is always visible. The enlarged viewer steps through the entire scene.
@@ -170,8 +170,8 @@ export const details: Detail[][] = [
       source: "https://en.wikipedia.org/wiki/Lagavulin_distillery",
     },
     {
-      name: "The drinks cabinet", crop: [1714, 418, 393], cutout: "shelves",
-      text: "The scribes keep a record in ink. I’ve kept one in bottles, cans and cups. These miniatures come from the covers of our first 125 episodes.",
+      name: "The drinks cabinet", crop: [1714, 418, 393],
+      text: "The scribes keep a record in ink. I’ve kept one in bottles, cans and cups. These 96 miniatures come from the covers of our first 125 episodes.",
       source: "#cabinet",
     },
   ],

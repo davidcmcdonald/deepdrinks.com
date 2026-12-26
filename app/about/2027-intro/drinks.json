@@ -1,4 +1,5 @@
 [
+  {"name":"Dr Pepper","episode":1,"videoId":"VchYETH80vw","note":"The can is visible on the cover. I couldn’t confirm the drink in the recording."},
   {"name":"Lagavulin 16","episode":2,"videoId":"QElTuAg90Ik","at":128},
   {"name":"Frangelico","episode":3,"videoId":"cleRmusCVHY","at":103},
   {"name":"Lo Bros cola kombucha","episode":4,"videoId":"jMBiocW8znY","at":93,"note":"We describe a cola kombucha. The Lo Bros label comes from the cover."},
@@ -52,6 +53,7 @@
   {"name":"Foster’s Lager","episode":61,"videoId":"mYlxKyy0MO4","at":94},
   {"name":"Lemon water","episode":64,"videoId":"7CX2f1sZ3As","at":406},
   {"name":"Orange juice","episode":65,"videoId":"P47sWfjiRJA","at":156,"note":"I had orange juice. My guest mentioned water."},
+  {"name":"Diet Dr Pepper","episode":66,"videoId":"pqBe5sQ6oJQ","at":420},
   {"name":"Coopers Dark Ale","episode":68,"videoId":"8jmNTYC-x6c","at":151,"note":"The dark Coopers beer appears on the cover. My guest had a local beer."},
   {"name":"Vodka","episode":69,"videoId":"GLlerkbLbOA","at":137,"note":"The vodka and Red Bull on this shelf went into the same glass."},
   {"name":"Red Bull","episode":69,"videoId":"GLlerkbLbOA","at":137,"note":"The Red Bull was a mixer for the vodka beside it."},

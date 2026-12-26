@@ -44,9 +44,9 @@ export default function About() {
         <Link className="intro-teaser" href="/about/2027-intro" aria-labelledby="intro-heading intro-read-more">
           <img src="/images/intro/scene-1.webp" alt="" width={1920} height={1080} />
           <div>
-            <p className="section-kicker">Behind the show &nbsp; / &nbsp; 7 min read</p>
+            <p className="section-kicker">Behind the show &nbsp; / &nbsp; 9 min read</p>
             <h2 id="intro-heading">Inside the 2027 intro</h2>
-            <p>David explores the symbolism of the 21-second intro, from the beagle in Plato’s cave to the drinks cabinet behind the scribes.</p>
+            <p>David explores the symbolism of the 21-second intro, from the beagle in Plato’s cave to the 96 drinks hidden behind the scribes.</p>
             <span id="intro-read-more" className="text-action">Read more <Glyph name="right" /></span>
           </div>
         </Link>
