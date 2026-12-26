@@ -6,6 +6,12 @@ import { framePath, scenes } from "./scenes";
 import css from "./intro.module.css";
 
 function Crop({ item, index }: { item: Detail; index: number }) {
+  if (item.cutout === "bubbles") return <span className={css.round} data-cutout="bubbles" aria-hidden="true">
+    {[1, 2, 3].map(n => <img key={n} src={"/images/intro/bubble-" + n + ".png"} alt="" />)}
+  </span>;
+  if (item.cutout === "shelves") return <span className={css.round} data-cutout="shelves" aria-hidden="true">
+    <svg viewBox="0 200 1392 1392"><use href="#article-shelves" /></svg>
+  </span>;
   if (item.cutout) return <span className={css.round} data-cutout={item.cutout} aria-hidden="true">
     <img src={"/images/intro/" + item.cutout + ".png"} loading="lazy" alt="" />
   </span>;

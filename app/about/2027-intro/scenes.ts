@@ -9,8 +9,8 @@ export const scenes = [
   },
   {
     time: "0:02", name: "Siduri’s tavern",
-    art: ["siduri", "pepper", "dates"],
-    detail: "A red can peeks out from behind the dates on Siduri’s table.",
+    art: ["siduri", "dates"],
+    detail: "Siduri at her table with a plate of dates.",
     frame: "Gilgamesh and Siduri face each other across an open jar, with a boat on the sea behind them.",
   },
   {
@@ -23,7 +23,7 @@ export const scenes = [
     time: "0:06", name: "The copyists",
     art: ["copy", "scribe"],
     detail: "A scribe and his scroll declaring the animal to be a bunny.",
-    frame: "At a writing desk by the harbour, a scribe copies the bunny verdict. A serpent flies behind the pillars and the top eight shelves hold 96 drinks. Two shelves remain empty.",
+    frame: "At a writing desk by the harbour, a scribe copies the bunny verdict. A serpent flies behind the pillars above a cabinet full of drinks.",
   },
   {
     time: "0:08", name: "Apollo",

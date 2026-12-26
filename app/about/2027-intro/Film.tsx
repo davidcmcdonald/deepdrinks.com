@@ -54,7 +54,14 @@ export function ViewFrame({ index }: { index: number }) {
         <span aria-live="polite">{scene.time} &nbsp; / &nbsp; {scene.name}</span>
         <button type="button" aria-label="Close full frame" onClick={() => modal.current?.close()}><Glyph name="close" /></button>
       </div>
-      {active !== null && <img width={1920} height={1080} src={framePath(active)} alt={scene.frame} />}
+      <div className={css.still} data-still="">
+        {active !== null && <img width={1920} height={1080} src={framePath(active)} alt={scene.frame} />}
+        {active === 1 && <span aria-hidden="true">
+          <img src="/images/intro/siduri.webp" alt="" />
+          <img src="/images/intro/dates.webp" alt="" />
+        </span>}
+        {active === 3 && <svg aria-hidden="true" viewBox="0 0 1392 2360"><use href="#article-shelves" /></svg>}
+      </div>
       <div className={css.modalBar}>
         <button type="button" onClick={() => advance(-1)}><Glyph name="left" /> Previous</button>
         <span>{(active ?? index) + 1} / {scenes.length}</span>

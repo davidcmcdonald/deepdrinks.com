@@ -46,7 +46,7 @@ export default function IntroPage() {
         <Link href="/about#show" className={css.kicker}>About the show</Link>
         <h1>Inside the <br/>intro<span>.</span></h1>
         <p className={css.deck}>The opening lasts 21 seconds. Some of these questions have been with me for most of my life.</p>
-        <p className={css.byline}>By <Link href="/about#david">David McDonald</Link><span>9 min read</span></p>
+        <p className={css.byline}>By <Link href="/about#david">David McDonald</Link><span>7 min read</span></p>
       </div>
       <Film />
     </header>
@@ -87,7 +87,7 @@ export default function IntroPage() {
         <p>I was going for “1 John vibes”. The scribe borrows his closing words from <a href="https://www.biblegateway.com/passage/?search=1+John+2%3A4&amp;version=KJV">1 John 2:4</a> in the King James Version.</p>
         <p>What happened to the person who saw a duck? In a single sentence, a disagreement about what we see has become an accusation of dishonesty.</p>
         <p>I understand the practical appeal of a shared interpretation. It gives a religious community something to teach its children and a basis for deciding how to live together. But where does that leave the person who reads the same text, takes it just as seriously and still sees a duck?</p>
-        <p>Through the arches, Jesus is teaching from a boat. I’ve put the Sea of Galilee beside the harbour of Alexandria and sent the Rainbow Serpent across the sky. On the desk is my favourite whisky, Lagavulin 16.</p>
+        <p>Through the arches, Jesus preaches from a boat before the storm. I’ve put the Sea of Galilee beside the harbour of Alexandria and sent the Rainbow Serpent across the sky. On the desk is my favourite whisky, Lagavulin 16.</p>
       </Scene>
 
       <Cabinet />
@@ -132,7 +132,7 @@ export default function IntroPage() {
           <p>The cutouts come from the Deep Drinks animation, which combines illustration, generated artwork, historical plates, photography and video. People, places and objects from different centuries share the frame.</p>
           <p>The flute player draws on <a href="https://en.wikipedia.org/wiki/Komus%C5%8D">a Japanese komusō</a> in a print by Suzuki Harunobu. A page in the courtyard uses a detail from the <a href="https://commons.wikimedia.org/wiki/File:Isaiah_Scroll_1.jpg">Great Isaiah Scroll</a>. The two walkers on Siduri’s shore are silhouettes adapted from the <a href="https://commons.wikimedia.org/wiki/File:BD_Hunefer.jpg">Papyrus of Hunefer</a>.</p>
           <p>The cave includes a cropped and tinted detail from <a href="https://commons.wikimedia.org/wiki/File:Burgess_Shale_Fossils.jpg">Burgess Shale Fossils</a> by Ryan Somma, used under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. The drawing on the pillar in the next scene is the <a href="https://en.wikipedia.org/wiki/Alexamenos_graffito">Alexamenos graffito</a>.</p>
-          <p>The winged scarab evokes <a href="https://en.wikipedia.org/wiki/Khepri">Khepri and the rising sun</a>. The boat takes its setting from <a href="https://www.biblegateway.com/passage/?search=Mark+4%3A1&amp;version=KJV">Mark 4:1</a>. The radio dishes refer to the <a href="https://en.wikipedia.org/wiki/Very_Large_Array">Very Large Array in <em>Contact</em></a>.</p>
+          <p>The winged scarab evokes <a href="https://en.wikipedia.org/wiki/Khepri">Khepri and the rising sun</a>. The boat and the storm appear in <a href="https://bible.usccb.org/bible/mark/4">Mark 4:1–2 and 35–41</a>. The radio dishes refer to the <a href="https://en.wikipedia.org/wiki/Very_Large_Array">Very Large Array in <em>Contact</em></a>.</p>
           <p>The book on the beach brings together <a href="https://www.cam.ac.uk/stories/darwins-tree-of-life">Darwin’s 1837 branching sketch</a> and finches from <a href="https://darwin-online.org.uk/converted/published/1845_Beagle_F14/1845_Beagle_F14.html">his 1845 account of the voyage</a>. The witch’s flight is an invention inspired by a story of travelling by sea in sieves in <a href="https://www.johngraycentre.org/wp-content/uploads/2021/11/Newes-From-Scotland.pdf#page=10"><em>Newes from Scotland</em></a>.</p>
         </details>
       </div>

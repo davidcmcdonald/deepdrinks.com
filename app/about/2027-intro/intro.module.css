@@ -64,15 +64,23 @@
 .more summary:hover {text-decoration:underline;text-underline-offset:4px}
 .more:not([open]) summary span:last-child,.more[open] summary span:first-child {display:none}
 .more .details {margin-top:24px}
+@media(min-width:761px) {
+  .more .details {grid-template-columns:repeat(6,minmax(0,1fr))}
+  .more .details li {grid-column:span 2}
+  .more .details li:nth-child(3n+1):last-child {grid-column:3/span 2}
+  .more .details li:nth-child(3n+1):nth-last-child(2) {grid-column:2/span 2}
+}
 .round {display:block;position:relative;isolation:isolate;aspect-ratio:1;overflow:hidden;border-radius:50%;background:#dfcfb4;width:100%}
 .round img {position:absolute;max-width:none;height:auto;pointer-events:none}
 .round[data-cutout="dharma"] {background:#2a2012}
-.round[data-cutout="spectacles"] {background:radial-gradient(#158481,#073c3d)}
 .round[data-cutout] img {inset:0;width:100%;height:100%;object-fit:contain}
-.round[data-cutout="spectacles"] img {inset:2% 0 0 -5%;width:104%;height:96%;transform:rotate(-16deg)}
+.round[data-cutout="bubbles"] {background:radial-gradient(#137e7c,#053d40)}
+.round[data-cutout="bubbles"] img:nth-child(1) {inset:48% auto auto 23%;width:40%;height:auto}
+.round[data-cutout="bubbles"] img:nth-child(2) {inset:25% auto auto 47%;width:23.33%;height:auto}
+.round[data-cutout="bubbles"] img:nth-child(3) {inset:9% auto auto 60%;width:15.56%;height:auto}
+.round[data-cutout="shelves"] {background:#2b180f}
+.round[data-cutout="shelves"] svg {width:100%;height:100%}
 .round[data-cutout="scarab"] {background:#d17b35}
-.round[data-cutout="gospel"] {background:radial-gradient(#f9bc56,#e38124)}
-.round[data-cutout="gospel"] img {inset:5%;width:90%;height:90%}
 .round[data-cutout="fossil"] {background:#422d1c}
 .round[data-cutout="fossil"] img {object-fit:cover}
 .round[data-cutout="ivory"] {background:#321f15}
@@ -127,7 +135,6 @@
 .scene[data-scene="1"] .art:before {background:#006c69;left:20%;top:4.5%;width:76%}
 .scene[data-scene="2"] .art:before {width:76%;left:7%;top:4%;background:#f5b33f}
 .art [data-piece=siduri] {width:84%;right:3%;bottom:8%}
-.art [data-piece=pepper] {width:18%;left:19%;bottom:12%}
 .art [data-piece=dates] {width:53%;bottom:3%;left:2%}
 .scene[data-scene="3"] .art:before {width:72%;left:3%;top:5%;background:#f7ab2d}
 .art [data-piece=duck] {width:82%;top:6%;left:2%}
@@ -153,13 +160,13 @@
 .cabinet {overflow-anchor:none;color-scheme:dark;color:var(--paper);background:#0b2a2b;padding:clamp(48px,5.5vw,84px) var(--gutter)}
 .cabinetInner {display:grid;grid-template-columns:.8fr 1fr;max-width:975px;margin:auto;gap:0 clamp(48px,7vw,112px);align-items:center}
 .shelves {position:relative;width:100%;max-width:410px;margin:auto;grid-row:1/3;grid-column:1;filter:drop-shadow(0 12px 10px #0004)}
-.shelves img {width:100%;height:auto}
+.shelves > svg {display:block;width:100%;height:auto}
 .shelves button {width:7.8%;height:9.42%;padding:0;position:absolute;transform:translate(-50%,-100%);border-radius:3px}
 .shelves button:hover,.shelves button[aria-pressed=true] {box-shadow:inset 0 0 0 2px #ffe592,0 0 0 2px #992819;background:#fff5ac1a}
 .cabinet :focus-visible,.modal :focus-visible {outline-color:white}
 .shelves button:focus-visible {outline-offset:0}
 .shelfIntro {align-self:end}
-.shelfIntro a {color:#ffcf8a;text-decoration:underline;text-underline-offset:.18em}
+.shelfIntro p a {color:#ffcf8a;text-decoration:underline;text-underline-offset:.18em}
 .shelfIntro a:hover {color:white}
 .shelfIntro .kicker {color:#ffce87}
 .shelfIntro .kicker:before {background:#ffce87}
@@ -189,6 +196,13 @@
 .modal {color-scheme:dark;position:fixed;margin:auto;max-width:min(96vw,1500px,calc((100dvh - 140px) * 16 / 9));width:100%;max-height:96dvh;overflow:auto;padding:0;border:none;background:var(--ink);color:white;border-radius:6px}
 .modal::backdrop {background:rgb(0 0 0 / .89)}
 .modal img {width:100%;height:auto}
+/* Register the original cutouts with the 1920 × 1080 stills, keeping the film untouched. */
+.still {position:relative;overflow:hidden;aspect-ratio:16/9}
+.still > span {position:absolute;inset:0;mask-image:radial-gradient(ellipse 6.5% 10.5% at 89.5% 68.6%,black 68%,transparent)}
+.still > span img {position:absolute;filter:saturate(.8) contrast(.92)}
+.still > span img:first-child {left:61%;top:7.6%;width:42.425%}
+.still > span img:last-child {left:78.2%;top:69.33%;width:30.15%}
+.still > svg {position:absolute;left:78.33%;top:.35%;width:21.43%;height:auto;clip-path:inset(1.1% 3% 22%);filter:sepia(.19) saturate(.95) contrast(.88) brightness(1.08) blur(.7px)}
 .modalBar {padding:5px 15px;justify-content:space-between;font-weight:620;font-size:.94rem;letter-spacing:.01em}
 .modalBar button {gap:8px;font-size:.9rem}
 .modalBar button:hover {color:#ffce87}
