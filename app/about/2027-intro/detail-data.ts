@@ -63,6 +63,6 @@ export const details: Detail[][] = [
     { name: "Peyote", text: "The small flowering cacti are peyote. They contain mescaline, a psychedelic that can change how we perceive the world.", crop: [1082, 969, 215], source: "https://en.wikipedia.org/wiki/Peyote" },
     { name: "The ayahuasca vine", text: "The twisting vine is caapi. The DMT in ayahuasca usually comes from the leaves of another plant, often chacruna.", crop: [1490, 146, 284], source: "https://en.wikipedia.org/wiki/Ayahuasca" },
     { name: "The microscope", text: "I spend most of the show examining other people’s ideas. Look where the microscope is pointing. This time I’m the specimen.", crop: [1754, 744, 328] },
-    { name: "The statue", text: "The four-armed figure holding a conch and a lotus is a nod to one of my most prized possessions, a statue I brought home from Bali. It lives on my bookshelf.", crop: [1700, 249, 437] },
+    { name: "The statue", text: "The four-armed figure holding a conch and a lotus is a nod to one of my most prized possessions, a statue of Shiva I brought home from Bali. It lives on my bookshelf.", crop: [1700, 249, 437] },
   ],
 ];

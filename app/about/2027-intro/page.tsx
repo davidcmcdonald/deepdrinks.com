@@ -54,15 +54,15 @@ export default function IntroPage() {
     <div className={css.paper}>
       <div className={css.lead}>
         <p>For years I’ve been asking people the question at the heart of Deep Drinks. <strong>What do you believe and why?</strong></p>
-        <p>The “why” gives away one of my own beliefs. I think our confidence in an idea should reflect the evidence for it. When I practised street epistemology, I’d often follow up with <em>“What, if anything, would change your mind?”</em></p>
-        <p>In Asakusa, Tokyo, I watched people draw incense smoke towards their faces. I wondered what would convince them the ritual had no spiritual effect. I was a Christian then, and it took me a moment to ask the same question of myself. <a href="https://www.youtube.com/watch?v=tFBly85d57g&amp;t=1100s">What would convince me that my prayers for healing had made no difference?</a></p>
-        <p>I wanted these 21 seconds to capture that moment when a question you’re asking someone else turns back on you.</p>
+        <p>I think our confidence in an idea should reflect the evidence or reason for it.</p>
+        <p>In almost every interview, I ask my guests, <em>“What, if anything, would change your mind?”</em> That question sparked my lifelong hobby of exploring other people’s worldviews. It’s also challenged me to revise my own.</p>
+        <p>Very early in that quest, I was visiting Asakusa in Tokyo. I watched people draw incense smoke towards their faces. What would convince them the ritual had no spiritual effect? I was a Christian then. <a href="https://www.youtube.com/watch?v=tFBly85d57g&amp;t=1100s">What would convince me that my prayers for healing made no difference?</a></p>
+        <p>I wanted these 21 seconds to reflect the many ways we see the world. Which ideas endure out of tradition? Which do we keep because they work? And which are true, or as close to the truth as we can get?</p>
       </div>
 
       <Scene number={1} title="Who’s looking at whom?">
-        <p>I wanted the first few seconds to feel genuinely strange. I love reading about ascetics and ancient mystery cults, and I liked the idea of opening on a musician whose face you can’t see, surrounded by eyes.</p>
-        <p>From behind a microphone, it’s easy to spend an hour examining someone else’s worldview without questioning my own. I wanted a few of those eyes looking back at me.</p>
-        <p>Across the courtyard, a man balances on a tower of books. Every book he adds to his reading list makes his position a little less stable.</p>
+        <p>I wanted the first few seconds to feel genuinely strange. A Japanese monk plays a bamboo flute, his face hidden beneath a woven basket hat. Across the courtyard, an ascetic sits cross-legged on a swaying tower of books.</p>
+        <p>Loose pages drift past two golden rings covered in eyes. As the rings turn, we travel through them and down a corridor of arches towards a distant door.</p>
       </Scene>
 
       <Scene number={2} title="A drink at the edge of the world">
