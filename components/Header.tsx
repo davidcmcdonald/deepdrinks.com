@@ -10,9 +10,9 @@ import Glyph from "./Glyph";
 
 const groups = {
   About: [
-    { href: "/#about", label: "About the show", icon: "audio" },
-    { href: "/intro", label: "Inside the intro", icon: "play" },
-    { href: "/about/david", label: "About David", icon: "person" },
+    { href: "/about#show", label: "About the show", icon: "audio",
+      child: { href: "/about/2027-intro", label: "Inside the 2027 intro" } },
+    { href: "/about#david", label: "About David", icon: "person" },
   ],
   Resources: [
     { href: "/recommended-reading", label: "Recommended reading", icon: "book" },
@@ -69,9 +69,16 @@ export default function Header() {
           {group} <Glyph name="chevron" />
         </button>
         <div className={"nav-popover" + (open ? " is-open" : "")} id={"nav-" + group}>
-          {groups[group].map(item => <Link key={item.href} href={item.href} aria-current={path === item.href ? "page" : undefined}>
-            <Glyph name={item.icon} /> {item.label}
-          </Link>)}
+          {groups[group].map(item => <div key={item.href}>
+            <Link href={item.href} aria-current={path === item.href ? "page" : undefined}>
+              <Glyph name={item.icon} /> {item.label}
+            </Link>
+            {"child" in item && <div className="nav-children" role="group" aria-label={item.label}>
+              <Link href={item.child.href} aria-current={path === item.child.href ? "page" : undefined}>
+                <Glyph name="play" /> {item.child.label}
+              </Link>
+            </div>}
+          </div>)}
         </div>
       </div>
     );

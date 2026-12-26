@@ -16,7 +16,7 @@ Open [the local Worker preview](http://127.0.0.1:8787/). Use Node 22.12 or newer
 
 ## Pages
 
-The homepage contains the latest episodes, landscape clips and the About section. The About menu links to that section and to `/about/david`, where David’s biography and two embedded interviews live. The headshot gallery at `/about/david/headshots` includes four original JPEG downloads. The old `/about` address redirects to `/#about`.
+The About menu links to the show at `/about#show` and David’s biography at `/about#david`. The show section features [Inside the 2027 intro](/about/2027-intro). The same page includes David’s two interviews. Old `/about/david` links retain their interview anchors. The headshot gallery remains at `/about/david/headshots`.
 
 ## YouTube
 
@@ -42,7 +42,7 @@ To update the saved list order, products, links and artwork, run `python scripts
 
 ## Cloudflare hosting
 
-The site runs as the `deepdrinks-com` Worker in David McDonald’s personal Cloudflare account. Next.js 14 exports the pages and artwork to `out/`. The Worker handles the video feed and the former `/about` URL. Wrangler creates the `VideoFeed` SQLite Durable Object binding on first deployment. Records are written only to this site’s Cloudflare storage. [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/) · [Cloudflare Durable Objects](https://developers.cloudflare.com/durable-objects/get-started/)
+The site runs as the `deepdrinks-com` Worker in David McDonald’s personal Cloudflare account. Next.js 14 exports the pages and artwork to `out/`. The Worker handles the video feed and redirects from `/intro` and `/2027-intro` to `/about/2027-intro`. Wrangler creates the `VideoFeed` SQLite Durable Object binding on first deployment. Records are written only to this site’s Cloudflare storage. [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/) · [Cloudflare Durable Objects](https://developers.cloudflare.com/durable-objects/get-started/)
 
 From this checkout, build and check the deployment locally.
 

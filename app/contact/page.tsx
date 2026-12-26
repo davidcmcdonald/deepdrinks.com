@@ -9,7 +9,7 @@ export const metadata = pageMetadata("/contact");
 export default function Contact() {
   return <section className="shell inner-page contact-page">
     <JsonLd json={{ ...pageSchema("/contact", "ContactPage"),
-      mainEntity: { "@type": "Person", "@id": absoluteUrl("/about/david#person"), name: "David McDonald", email: SITE.email } }} />
+      mainEntity: { "@type": "Person", "@id": absoluteUrl("/about#david"), name: "David McDonald", email: SITE.email } }} />
     <div className="contact-intro">
       <a className="back-link" href="/">Deep Drinks <span>/</span></a>
       <h1>Contact<span className="heading-period">.</span></h1>

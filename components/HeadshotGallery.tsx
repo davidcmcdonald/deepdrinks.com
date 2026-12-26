@@ -18,7 +18,7 @@ function original(slug: string) {
 
 const gallerySchema = {
   ...pageSchema("/about/david/headshots", "ImageGallery"),
-  about: { "@id": absoluteUrl("/about/david#person") },
+  about: { "@id": absoluteUrl("/about#david") },
   image: headshots.map(photo => ({
     "@type": "ImageObject", name: photo.name, caption: photo.alt,
     contentUrl: absoluteUrl(original(photo.slug)), thumbnailUrl: absoluteUrl("/images/headshots/" + photo.slug + ".webp"),

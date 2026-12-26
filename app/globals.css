@@ -43,6 +43,10 @@ a, button { touch-action: manipulation; }
 .nav-trigger { border: 0; }
 .nav-popover { display: none; position: absolute; right: -12px; top: 100%; width: 222px; padding: 6px; border-radius: 8px; background: var(--card); border: 1px solid var(--line); box-shadow: 0 12px 36px rgb(0 0 0 / .35); }
 .nav-popover.is-open { display: block; }
+#nav-About { width: min(248px, calc(100vw - 52px)); }
+.nav-popover .nav-children { margin-left: 20px; padding-left: 5px; border-left: 1px solid var(--line); }
+.nav-popover .nav-children a { padding-block: 10px; font-size: .82rem; gap: 8px; }
+.nav-popover .nav-children svg { width: 14px; height: 14px; color: #ff7773; }
 .nav-popover a { display: flex; align-items: center; gap: 10px; padding: 12px; font-size: .88rem; color: var(--fog); border-radius: 4px; }
 .nav-popover a:hover, .nav-popover a:focus-visible { background: rgb(255 255 255 / .06); }
 .menu-button { display: none; border: 0; }

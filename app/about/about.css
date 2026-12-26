@@ -1,0 +1,63 @@
+.about-page { max-width: 1220px; }
+.show-lead {
+  display: grid;
+  grid-template-columns: 1fr 1.03fr;
+  align-items: center;
+  gap: clamp(34px, 5.6vw, 84px);
+}
+.show-copy .host-line { margin-bottom: 18px; }
+.show-copy .signal, .about-page .heading-period { color: #ff6462; }
+.show-copy h1, .david-title h2 {
+  font-size: clamp(2.72rem, 4.65vw, 4.65rem);
+  line-height: 1.03;
+  font-weight: 670;
+  letter-spacing: -.064em;
+  text-wrap: balance;
+}
+.show-question {
+  margin-top: 24px;
+  font: italic clamp(1.43rem, 2.05vw, 2.12rem)/1.25 Georgia, serif;
+  color: #f5eddc;
+}
+.show-copy p:not(.host-line, .show-question), .intro-teaser h2 + p {
+  color: var(--fog);
+  font-size: 1.03rem;
+  line-height: 1.68;
+  margin-top: 14px;
+  max-width: 59ch;
+}
+.show-copy .about-links { margin-top: 14px; }
+.show-photo { width: 100%; height: auto; border-radius: 6px; }
+.intro-feature { margin-block: clamp(35px, 4.4vw, 66px) clamp(50px, 6vw, 90px); }
+.intro-teaser {
+  display: grid;
+  grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
+  align-items: center;
+  gap: clamp(28px, 4.5vw, 68px);
+  padding: clamp(18px, 2.4vw, 34px);
+  border: 1px solid #253e40;
+  background: #0e2225;
+  border-radius: 8px;
+}
+.intro-teaser img { width: 100%; height: auto; border-radius: 4px; }
+.intro-teaser .section-kicker { color: #f1c682; margin-bottom: 12px; }
+.intro-teaser h2 { font-size: clamp(1.95rem, 3vw, 3.2rem); font-weight: 680; line-height: 1.07; letter-spacing: -.049em; color: #f5eddc; }
+.intro-teaser h2 + p { margin-top: 12px; font-size: 1rem; }
+.intro-teaser .text-action { margin-top: 7px; color: white; }
+.intro-teaser:hover { border-color: #6e9089; }
+.intro-teaser:hover .text-action { text-decoration: underline; text-underline-offset: 5px; }
+.about-page .bio-opening { border-color: #ff6462; }
+@media (min-width: 741px) and (max-width: 1060px) {
+  .show-photo { height: 100%; max-height: 460px; object-fit: cover; object-position: 60% 50%; }
+  .show-copy h1 { font-size: 4.6vw; }
+  .show-copy p:not(.host-line, .show-question), .intro-teaser h2 + p { font-size: .96rem; }
+}
+@media (max-width: 740px) {
+  .show-lead, .intro-teaser { grid-template-columns: 1fr; gap: 24px; }
+  .show-copy h1, .david-title h2 { font-size: clamp(2rem, 10.3vw, 3.35rem); }
+  .show-question { margin-top: 19px; }
+  .show-copy p:not(.host-line, .show-question) { font-size: .98rem; }
+  .intro-teaser { gap: 20px; }
+  .intro-teaser h2 { font-size: clamp(1.63rem, 6.6vw, 2.15rem); }
+  .intro-teaser .text-action { min-height: 30px; }
+}

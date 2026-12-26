@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: SITE.title,
   description: SITE.description,
-  authors: [{ name: "David McDonald", url: SITE.url + "/about/david" }],
+  authors: [{ name: "David McDonald", url: SITE.url + "/about#david" }],
   icons: { icon: "/favicon.ico", apple: "/apple-icon.png" },
   manifest: "/manifest.webmanifest",
 };

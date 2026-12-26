@@ -14,8 +14,8 @@ export default function Footer() {
         <nav aria-label="Explore Deep Drinks">
           <a href="/#episodes">Recent episodes</a>
           <a href="/#clips">Latest clips</a>
-          <a href="/#about">About the show</a>
-          <Link href="/about/david">About David</Link>
+          <Link href="/about#show">About the show</Link>
+          <Link href="/about#david">About David</Link>
         </nav>
         <nav aria-label="Resources and support">
           <Link href="/recommended-reading">Recommended reading</Link>

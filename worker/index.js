@@ -30,9 +30,8 @@ export default {
       url.port = "";
       return Response.redirect(url, 308);
     }
-    if (url.pathname === "/about" || url.pathname === "/about/") {
-      url.pathname = "/";
-      url.hash = "about";
+    if (url.pathname === "/intro" || url.pathname === "/intro/" || url.pathname === "/2027-intro" || url.pathname === "/2027-intro/") {
+      url.pathname = "/about/2027-intro";
       return Response.redirect(url, 308);
     }
     if (url.pathname !== "/api/videos" && url.pathname !== "/api/videos/") return env.ASSETS.fetch(request);

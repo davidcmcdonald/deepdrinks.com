@@ -10,6 +10,8 @@
 .kicker,.label,.cabinetDetail small {font-size:.7rem;font-weight:710;letter-spacing:.15em;text-transform:uppercase;line-height:1.4}
 .kicker,.label,.play,.view,.byline,.modalBar,.arrows,.links,.cabinetDetail a {display:flex;align-items:center;gap:12px}
 .kicker {color:var(--fog)}
+.heading .kicker {width:fit-content}
+.heading .kicker:hover {color:white;text-decoration:underline;text-underline-offset:4px}
 .kicker:before {content:"";width:31px;height:3px;background:var(--red)}
 .heading h1 {color:var(--paper);font-size:clamp(3.6rem,6.3vw,6.7rem);font-weight:730;line-height:.97;letter-spacing:-.07em;margin:23px 0 26px}
 .heading h1 span {color:var(--red)}

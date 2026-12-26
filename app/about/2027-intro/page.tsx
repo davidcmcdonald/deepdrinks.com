@@ -7,7 +7,7 @@ import { Film, ViewFrame } from "./Film";
 import { framePath, scenes, videoId } from "./scenes";
 import css from "./intro.module.css";
 
-export const metadata = pageMetadata("/intro");
+export const metadata = pageMetadata("/about/2027-intro");
 
 function Scene({ number, title, children }: { number: number; title: string; children: ReactNode }) {
   const index = number - 1;
@@ -29,9 +29,9 @@ function Scene({ number, title, children }: { number: number; title: string; chi
 export default function IntroPage() {
   return <article className={css.essay}>
     <JsonLd json={{
-      ...pageSchema("/intro", "Article"),
+      ...pageSchema("/about/2027-intro", "Article"),
       headline: "Inside the Deep Drinks intro",
-      author: { "@type": "Person", name: "David McDonald", url: absoluteUrl("/about/david") },
+      author: { "@type": "Person", name: "David McDonald", url: absoluteUrl("/about#david") },
       image: absoluteUrl(framePath(0)),
       video: {
         "@type": "VideoObject", name: "What Do You Believe and Why? | The New Deep Drinks Intro (2027)",
@@ -41,10 +41,10 @@ export default function IntroPage() {
     }}/>
     <header className={"shell " + css.hero}>
       <div className={css.heading}>
-        <p className={css.kicker}>Behind the show</p>
+        <Link href="/about#show" className={css.kicker}>About the show</Link>
         <h1>Inside the <br/>intro<span>.</span></h1>
         <p className={css.deck}>How did a can of Dr Pepper end up in the <em>Epic of Gilgamesh</em>? And who let a beagle into Plato’s cave?</p>
-        <p className={css.byline}>By <Link href="/about/david">David McDonald</Link><span>5 min read</span></p>
+        <p className={css.byline}>By <Link href="/about#david">David McDonald</Link><span>5 min read</span></p>
       </div>
       <Film />
     </header>
@@ -100,7 +100,7 @@ export default function IntroPage() {
       </Scene>
 
       <Scene number={7} title="The bird that won’t stay on the page">
-        <p>When I was a Christian, I started looking into creation and evolution expecting the evidence to back up what I already believed. That little side project ended up changing <Link href="/about/david">the course of my life</Link>.</p>
+        <p>When I was a Christian, I started looking into creation and evolution expecting the evidence to back up what I already believed. That little side project ended up changing <Link href="/about#david">the course of my life</Link>.</p>
         <p>So the finch gets to leave the book. If you’ve ever had a question follow you around long after you’ve closed the thing you were reading, you’ll know why that bit’s in there.</p>
         <p>Across the water, a woman sails through the sky in a sieve. That’s a nod to the <a href="https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/month/aug2000.html">North Berwick witch trials</a>. A storm at sea became an accusation against real people. There can be a hell of a lot riding on how we explain something.</p>
         <p>As for the tortoise, I’d quite like my bottle back.</p>

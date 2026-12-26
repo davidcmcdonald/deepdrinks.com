@@ -37,8 +37,9 @@ export default function Home() {
           <p>Deep Drinks is a long-form interview podcast hosted by David McDonald. Over a favourite drink, David sits down with scholars, creators and people whose lives put the big questions into focus.</p>
           <p>The conversations move between religion, philosophy, science and human rights, with room for a guest to tell the whole story.</p>
           <div className="about-links">
-            <Link className="text-action" href="/about/david">David’s story <Glyph name="right"/></Link>
-            <Link className="text-action" href="/about/david#harmonic-atheist">Why Deep Drinks <Glyph name="play"/></Link>
+            <Link className="text-action" href="/about#show">About the show <Glyph name="right"/></Link>
+            <Link className="text-action" href="/about#david">About David <Glyph name="right"/></Link>
+            <Link className="text-action" href="/about#harmonic-atheist">Why Deep Drinks <Glyph name="play"/></Link>
           </div>
           <div className="resource-links">
             <Link href="/recommended-reading"><Glyph name="book" /> Recommended reading <Glyph name="right" /></Link>
@@ -56,7 +57,7 @@ export default function Home() {
           {
             "@type": "PodcastSeries", "@id": absoluteUrl("/#podcast"), name: SITE.title,
             url: absoluteUrl("/"), description: SITE.description, image: studioPhoto.url, inLanguage: "en-AU",
-            author: { "@type": "Person", "@id": absoluteUrl("/about/david#person"), name: "David McDonald", url: absoluteUrl("/about/david") },
+            author: { "@type": "Person", "@id": absoluteUrl("/about#david"), name: "David McDonald", url: absoluteUrl("/about#david") },
             sameAs: [SITE.socials.apple, SITE.socials.spotify, SITE.socials.youtube],
           },
         ],
