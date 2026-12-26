@@ -23,8 +23,8 @@ export const details: Detail[][] = [
     { name: "Diogenes’ dog", text: "He’s a beagle because of my own dog, Mannie, and our old dog, Butters.", crop: [1611, 652, 224] },
     { name: "The discarded bowl", text: "Diogenes is said to have thrown away his cup after watching a child drink from cupped hands.", crop: [1791, 1009, 141], source: "https://en.wikipedia.org/wiki/Diogenes" },
     { name: "The fossil", text: "A Burgess Shale fossil brings the question of evidence into the cave itself.", crop: [1635, 1031, 98], source: "https://commons.wikimedia.org/wiki/File:Burgess_Shale_Fossils.jpg" },
-    { name: "Wandjina", text: "The faint figure on the cave wall represents a Wandjina, one of the ancestral beings of the Kimberley described by the Mowanjum community.", crop: [1590, 291, 198], source: "https://mowanjumarts.com/about/culture" },
-    { name: "The Asherah jar", text: "Could this be a picture of the biblical God and his wife? An inscription at Kuntillet ʿAjrud mentions Yahweh and “his asherah”. Some scholars see the pair as Yahweh and the goddess Asherah. Others see two figures of the Egyptian god Bes.", crop: [78, 686, 154], source: "https://en.wikipedia.org/wiki/Kuntillet_Ajrud_inscriptions" },
+    { name: "Wandjina", text: "The faint figure on the cave wall represents a Wandjina, one of the ancestral beings described by the Mowanjum Aboriginal community in Western Australia’s Kimberley region.", crop: [1590, 291, 198], source: "https://mowanjumarts.com/about/culture" },
+    { name: "The Asherah jar", text: "Could this be a picture of the biblical God and his wife? An inscription at Kuntillet ʿAjrud mentions Yahweh and “his asherah”. Some scholars see the pair as Yahweh and the goddess Asherah.", crop: [78, 686, 154], source: "https://en.wikipedia.org/wiki/Kuntillet_Ajrud_inscriptions" },
     { name: "Ganesha", text: "A small bronze figure of the Hindu god dances beside a very modern copper mug.", crop: [445, 917, 216] },
   ],
   [

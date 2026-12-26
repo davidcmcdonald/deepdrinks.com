@@ -56,7 +56,8 @@ export default function IntroPage() {
         <p>For years I’ve been asking people the question at the heart of Deep Drinks. <strong>What do you believe and why?</strong></p>
         <p>I think our confidence in an idea should reflect the evidence or reason for it.</p>
         <p>In almost every interview, I ask my guests, <em>“What, if anything, would change your mind?”</em> That question sparked my lifelong hobby of exploring other people’s worldviews. It’s also challenged me to revise my own.</p>
-        <p>Very early in that quest, I was visiting Asakusa in Tokyo. I watched people draw incense smoke towards their faces. What would convince them the ritual had no spiritual effect? I was a Christian then. <a href="https://www.youtube.com/watch?v=tFBly85d57g&amp;t=1100s">What would convince me that my prayers for healing made no difference?</a></p>
+        <p>Very early in that quest, I visited Asakusa in Tokyo, where the Buddhist temple <a href="https://en.wikipedia.org/wiki/Sens%C5%8D-ji">Sensō-ji</a> stands beside <a href="https://en.wikipedia.org/wiki/Asakusa_Shrine">Asakusa Shrine</a>. As I watched people draw incense smoke towards their faces, I imagined asking the Buddhist and Shinto worshippers around me, <em>“What would convince you that this ritual had no spiritual effect?”</em></p>
+        <p>I was a Christian then, and I realised I had to ask myself the same question. <a href="https://www.youtube.com/watch?v=tFBly85d57g&amp;t=1100s">What would convince me that my prayers for healing made no difference?</a></p>
         <p>I wanted these 21 seconds to reflect the many ways we see the world. Which ideas endure out of tradition? Which do we keep because they work? And which are true, or as close to the truth as we can get?</p>
       </div>
 
@@ -75,7 +76,8 @@ export default function IntroPage() {
         <p>The prisoners in <a href="https://en.wikipedia.org/wiki/Allegory_of_the_cave">Plato’s cave</a> have spent their lives watching shadows on a wall. The one I chose for them is the <a href="https://en.wikipedia.org/wiki/Rabbit%E2%80%93duck_illusion">duck–rabbit</a>, first published in the German humour magazine <em>Fliegende Blätter</em> in 1892.</p>
         <p>The beagle offers a third interpretation. <strong>“SQUIRREL!”</strong></p>
         <p>I doubt he’s particularly interested in settling a philosophical dispute. He wants to know if there’s something worth chasing.</p>
-        <p>I’ve spent a lot of time thinking about consciousness in species other than our own. I still find it strange how easily we put ourselves at the centre of a discussion about consciousness. Why should the three humans in the cave be the only ones whose experience interests us?</p>
+        <p>I’ve spent a lot of time thinking about consciousness in species other than our own.</p>
+        <p>Why should the three humans in the cave be the only ones whose experience interests us?</p>
         <p className={css.aside}>Also, “dog” backwards is “God”.</p>
       </Scene>
 
@@ -101,7 +103,7 @@ export default function IntroPage() {
         <p>We follow the rocket through the clouds to Krishna and Arjuna. In the <em>Bhagavad Gita</em>, <a href="https://en.wikipedia.org/wiki/Bhagavad_Gita">Arjuna looks across the battlefield</a> and recognises people he loves among those he’s expected to fight.</p>
         <p>Arjuna’s dilemma is a moral one. On Deep Drinks, I often struggle with a question of my own. How do I give a wide range of views a fair hearing while staying true to my commitments as a feminist, an anti-racist and an ally to the LGBTQ community?</p>
         <p>The three fairies making off with our drinks take me back to <a href="https://www.youtube.com/watch?v=aRocseJCbhs&amp;t=1033s">stories I heard in Scotland</a> and a book I love, W. Y. Evans-Wentz’s <a href="https://www.gutenberg.org/cache/epub/34853/pg34853-images.html#Page_17"><em>The Fairy-Faith in Celtic Countries</em></a>. Published in 1911, it devotes more than 200 pages to a chapter called “The Taking of Evidence”. Evans-Wentz spoke directly to people who said they’d seen fairies.</p>
-        <p>When I hear that we should trust the disciples’ testimony about the resurrection, I often wonder why we don’t give these accounts of fairies the same weight. In some cases the person collecting the story could sit down with the witness and ask the very questions I’d love to ask the disciples.</p>
+        <p>When I hear that we should trust the disciples’ testimony about the resurrection of Jesus or accounts of <a href="https://en.wikipedia.org/wiki/Isra_and_Mi%27raj">Muhammad’s ascent through the heavens</a>, I wonder why we don’t give the same weight to people who say they’ve seen fairies. Evans-Wentz could ask his witnesses the very questions I’d love to put to the disciples or to Muhammad.</p>
       </Scene>
 
       <Scene number={7} title="The bird that won’t stay on the page">
