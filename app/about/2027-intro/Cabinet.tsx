@@ -26,8 +26,8 @@ export default function Cabinet() {
       <div className={css.shelfIntro}>
         <p className={css.kicker}>Behind the scribes</p>
         <h2 id="shelf-title">What’s on the shelf?</h2>
-        <p>I went back through the artwork for the first 125 episodes. There are 96 little drinks on these shelves, in the order they first appeared on a cover. You’ll find raspberry leaf tea up the top and hot chocolate down on shelf eight.</p>
-        <p>Pick a drink to find its episode.</p>
+        <p>I revisited the covers of the first 125 episodes and arranged these 96 drinks in order of their first appearance. You’ll find raspberry leaf tea on the top shelf and hot chocolate on the eighth.</p>
+        <p>Select a drink to find its episode.</p>
       </div>
       <div className={css.shelves}>
         <img src={image} width={1392} height={2360} loading="lazy" alt="Ten wooden shelves filled with miniature drinks, starting at the top left." />
@@ -69,7 +69,7 @@ export default function Cabinet() {
             </div>
           </div>
         </div>
-        <p className={css.small}>I’ve grouped unlabelled pours by the glass, colour and garnish. Some are educated guesses. The covers don’t tell us who drank what.</p>
+        <p className={css.small}>I grouped unlabelled drinks by glass shape, colour and garnish. Some identifications are tentative, and the covers don’t tell us who chose each drink.</p>
       </div>
     </div>
   </aside>;

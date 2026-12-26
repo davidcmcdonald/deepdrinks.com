@@ -51,74 +51,74 @@ export default function IntroPage() {
 
     <div className={css.paper}>
       <div className={css.lead}>
-        <p>When I sat down with <a href="https://www.youtube.com/watch?v=0K5Je5SfkU4">Michael Jones for episode 121</a>, we put our whisky glasses along a line to show each other where we stood on a question.</p>
-        <p>I like that you can do that with a glass. You can put it right down one end, take a sip, think about what the other bloke just said and move it an inch.</p>
-        <p>At the heart of Deep Drinks is a question I’ve been asking people for years. <strong>What do you believe and why?</strong></p>
-        <p>Then there’s the other question. What are you drinking?</p>
-        <p>I reckon almost everyone has a drink that means something to them. There’s a world of difference between “English Breakfast, milk, two sugars” and “That’s how Dad used to make it.” Sometimes you’re halfway through a story about someone you love before we’ve even got to God.</p>
-        <p>I wanted the intro to feel like one of those conversations. It’s a mash of ideas from the first 125 episodes, with a fair bit of artistic licence and about 21 seconds to get through it all.</p>
+        <p>When I sat down with <a href="https://www.youtube.com/watch?v=0K5Je5SfkU4">Michael Jones for episode 121</a>, we each placed a whisky glass on a line to show where we stood on a question.</p>
+        <p>Every time I took a sip, I had to decide where to set the glass down again. Had anything Michael said moved me, even an inch?</p>
+        <p>For years I’ve been asking people the question at the heart of Deep Drinks. <strong>What do you believe and why?</strong></p>
+        <p>Sometimes the best way into that conversation is to ask, “What are you drinking?”</p>
+        <p>Almost everyone has a drink that means something to them. “English breakfast tea with milk and two sugars” tells me how you like your tea. “That’s how my father used to make it” gives me a reason to ask about him. We could spend an hour talking about someone you love before either of us mentions God.</p>
+        <p>I wanted the intro to feel like one of those conversations. It’s a 21-second collage of people, stories and ideas from the first 125 episodes.</p>
       </div>
 
       <Scene number={1} title="Who’s looking at whom?">
-        <p>The first person you see has a basket over his head. He’s a Japanese <em>komusō</em>, playing a bamboo flute. Everyone else seems to have brought enough eyes to make up for him.</p>
-        <p>It’s very easy, particularly with a microphone in front of you, to sit there examining someone else’s worldview. I wanted a few of those eyes looking back at me.</p>
-        <p>And the bloke perched on all those books? I quite like that the more you add to his reading list, the harder it is for him to keep his balance.</p>
+        <p>The first person you see is a Japanese <em>komusō</em> playing a bamboo flute. A woven basket hat conceals his face. Beside him, two rings of eyes slowly rotate.</p>
+        <p>From behind a microphone, it’s easy to spend an hour examining someone else’s worldview without ever questioning my own. I wanted a few of those eyes looking back at me.</p>
+        <p>Across the courtyard, a man balances on a tower of books. Every book he adds to his reading list makes his position a little less stable.</p>
       </Scene>
 
       <Scene number={2} title="A drink at the edge of the world">
-        <p>Gilgamesh has lost his friend Enkidu. Terrified of his own death, he goes looking for a way to live forever. Somewhere along the way he meets <a href="https://en.mouseia.org/texts/gilgamesh/tablet-14">Siduri, a tavern keeper by the sea</a>.</p>
-        <p>Of all the people he could have met on that journey, I’m glad one of them ran a bar. Ask someone about the afterlife and you might get a very considered theological answer. Ask them who they’d like to see again and you can end up having quite a different conversation.</p>
-        <p>The can behind the dates is a little nod to the cover of <a href="https://www.youtube.com/watch?v=VchYETH80vw">episode one</a>. I’ll take responsibility for that particular anachronism.</p>
+        <p>Gilgamesh has lost his friend Enkidu. Terrified of his own death, he sets out in search of immortality. On his journey he meets <a href="https://en.mouseia.org/texts/gilgamesh/tablet-14">Siduri, a tavern keeper by the sea</a>.</p>
+        <p>I keep thinking about the two questions I could ask a grieving man at that table. “Do you believe in an afterlife?” might lead to a discussion about theology. “Who would you most like to see again?” might lead to a story about Enkidu.</p>
+        <p>I borrowed the can of Dr Pepper behind the dates from the cover of <a href="https://www.youtube.com/watch?v=VchYETH80vw">episode one</a>. I’ll take responsibility for that particular anachronism.</p>
       </Scene>
 
       <Scene number={3} title="I saw a duck. You saw a rabbit.">
         <p>In <a href="https://classics.mit.edu/Plato/republic.8.vii.html">Plato’s cave</a>, the prisoners have spent their lives watching shadows on a wall. I gave them a particularly unhelpful shadow.</p>
-        <p>Look at the two shapes on the left. They’re a duck’s bill. Give it a second and they’re a rabbit’s ears. What I find fascinating is that I can tell you exactly how to see the rabbit and still be stuck looking at the duck myself.</p>
-        <p>The dog, having considered both positions, has gone with <strong>“SQUIRREL!”</strong></p>
+        <p>Look at the two shapes on the left. One moment they form a duck’s bill, the next a rabbit’s ears. I can explain exactly how to see the rabbit while all I can see is the duck.</p>
+        <p>The beagle offers a third interpretation. <strong>“SQUIRREL!”</strong></p>
       </Scene>
 
       <Scene number={4} title="And the Lord said…">
-        <p>By the time we get to the next room, somebody’s put it in writing.</p>
+        <p>In the next room, a scribe has committed one interpretation to writing.</p>
         <blockquote>“Verily, this is assuredly a bunny. Whosoever saith it is a duck is a liar, and the truth is not in him.”</blockquote>
-        <p>That’s my contribution to the biblical canon. I’m still waiting to hear back.</p>
-        <p>What happened to the perfectly reasonable person who saw a duck? In the space of a sentence we’ve gone from disagreeing with them to questioning their integrity.</p>
-        <p>Conversations with <a href="https://www.youtube.com/watch?v=rUASItKk8N8">Robyn Faith Walsh</a> and <a href="https://www.youtube.com/watch?v=obsoP4oSPWw">Matt Monger</a> have given me a lot to think about here. Who wrote the words, who passed them on, and whose voice am I hearing when I read them in English?</p>
+        <p>That’s my contribution to the biblical canon. I’m still awaiting a response.</p>
+        <p>What happened to the person who saw a duck? In a single sentence, a disagreement about what we see has become an accusation of dishonesty.</p>
+        <p>I often think of my conversations with <a href="https://www.youtube.com/watch?v=rUASItKk8N8">Robyn Faith Walsh</a> and <a href="https://www.youtube.com/watch?v=obsoP4oSPWw">Matt Monger</a> when I read an ancient text. Who wrote these words? Who passed them on? Whose voice am I hearing when I read them in English?</p>
       </Scene>
 
       <Cabinet />
 
       <Scene number={5} title="Another stack of paper">
-        <p>Keep an eye on the page as we leave the scribes. We come out beside <a href="https://science.nasa.gov/people/margaret-hamilton/">Margaret Hamilton</a> and the printout of the Apollo flight software her team worked on.</p>
-        <p>I love that photograph. Say “we went to the Moon” and I picture a rocket. Show me a woman standing next to a stack of code as tall as she is and I start wondering how many people I’ve just left out of the word “we”.</p>
-        <p>If you can see someone laughing in the Moon, that’s me. We can probably rule out equipment failure.</p>
+        <p>A page carries us from the scribes to <a href="https://science.nasa.gov/people/margaret-hamilton/">Margaret Hamilton</a> and a printout of the Apollo flight software her team helped develop.</p>
+        <p>I love that photograph. When I hear “we went to the Moon”, I picture a rocket. When I see Hamilton beside a stack of code as tall as she is, I wonder how many people I’ve left out of the word “we”.</p>
+        <p>If you look closely at the Moon, you might see me laughing.</p>
       </Scene>
 
       <Scene number={6} title="A conversation before a battle">
-        <p>We follow the rocket through the clouds and come out alongside Krishna and Arjuna. In the <em>Bhagavad Gita</em>, Arjuna looks across the battlefield and recognises people he loves. Suddenly the question of what he ought to do has faces attached to it.</p>
-        <p>That’s often where an interview gets interesting for me. Would I give the same answer if I knew the person who had to live with it?</p>
-        <p>One of my earliest guests was <a href="https://www.youtube.com/watch?v=jMBiocW8znY">a Hare Krishna named Arjuna</a>. The three little fairies making off with the drinks are entirely my doing.</p>
+        <p>We follow the rocket through the clouds to Krishna and Arjuna. In the <em>Bhagavad Gita</em>, Arjuna looks across the battlefield and recognises people he loves among those he’s expected to fight.</p>
+        <p>His dilemma raises a question I often ask myself during interviews. Would I give the same answer if I knew the person who had to live with it?</p>
+        <p>One of my earliest guests was <a href="https://www.youtube.com/watch?v=jMBiocW8znY">a Hare Krishna named Arjuna</a>. The three fairies carrying away the drinks were my own addition to the story.</p>
       </Scene>
 
       <Scene number={7} title="The bird that won’t stay on the page">
-        <p>When I was a Christian, I started looking into creation and evolution expecting the evidence to back up what I already believed. That little side project ended up changing <Link href="/about#david">the course of my life</Link>.</p>
-        <p>So the finch gets to leave the book. If you’ve ever had a question follow you around long after you’ve closed the thing you were reading, you’ll know why that bit’s in there.</p>
-        <p>Across the water, a woman sails through the sky in a sieve. That’s a nod to the <a href="https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/month/aug2000.html">North Berwick witch trials</a>. A storm at sea became an accusation against real people. There can be a hell of a lot riding on how we explain something.</p>
-        <p>As for the tortoise, I’d quite like my bottle back.</p>
+        <p>When I was a Christian, I began researching creation and evolution expecting the evidence to confirm what I already believed. That research changed <Link href="/about#david">the course of my life</Link>.</p>
+        <p>I wanted the finch to fly off the page because some questions follow us long after we close the book.</p>
+        <p>Across the water, a woman sails through the sky in a sieve. The image draws on accounts of the <a href="https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/month/aug2000.html">North Berwick witch trials</a>. What stays with me is how a question about the cause of a storm at sea became a question of whom to punish for it.</p>
+        <p>I’m still waiting for the tortoise to return my bottle.</p>
       </Scene>
 
-      <Scene number={8} title="Somewhere in there, a cup of tea">
-        <p>Watch where the finch lands. There’s a microscope, a pile of books, a parade of gods and religious figures floating past on balloons, and me having a lovely time in a cup of tea.</p>
-        <p>I wanted to leave myself in the picture. I’ve got a history, a set of convictions and plenty of blind spots. Anyone coming on the show is quite entitled to turn the question around.</p>
-        <p>Which brings me back to those two glasses.</p>
+      <Scene number={8} title="A cup of tea">
+        <p>Watch where the finch lands. Among the books, the microscope and the balloons carrying the faces of gods and religious figures, you’ll find me relaxing in a cup of tea.</p>
+        <p>I wanted to leave myself in the picture. I bring my own history, convictions and blind spots to every interview. My guests have every right to ask me what I believe and why.</p>
+        <p>That brings me back to those two glasses.</p>
       </Scene>
     </div>
 
     <footer className={css.outro}>
       <div className={css.closing}>
         <h2>What would it take to move <em>my</em> glass?</h2>
-        <p>If I reckon you ought to shift yours an inch when I make a decent point, I owe you the same courtesy.</p>
-        <p>While you’re thinking about that, if you were coming on Deep Drinks, what would you bring to drink? I’d love to know the story behind it.</p>
-        <p>Cheers,<br/><strong>David</strong></p>
+        <p>I can hardly ask you to reconsider a belief you’ve held for years unless I’m prepared to do the same.</p>
+        <p>And if you joined me on Deep Drinks, what would you bring to drink? I’d love to hear the story behind your choice.</p>
+        <p><strong>David</strong></p>
         <div className={css.links}>
           <Link href="/contact">Tell me your story</Link>
           <Link href="/episodes">Explore the episodes</Link>

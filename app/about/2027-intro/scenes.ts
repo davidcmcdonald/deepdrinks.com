@@ -34,7 +34,7 @@ export const scenes = [
   {
     time: "0:11", name: "The chariot",
     art: ["chariot", "fairy"],
-    detail: "Krishna at the reins, Arjuna with a bow and a little runner absconding with a bottle of whisky.",
+    detail: "Krishna holds the reins, Arjuna carries a bow and a fairy runs with a bottle of whisky.",
     frame: "Krishna and Arjuna ride past elephants, a torii and Zeus. Three tiny figures run the other way carrying drinks.",
   },
   {
