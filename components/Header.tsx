@@ -97,7 +97,7 @@ export default function Header() {
         <nav id="site-nav" aria-label="Main navigation" className={"nav" + (menu ? " is-open" : "")}>
           {dropdown("About")}
           <a href={SITE.socials.spotify} target="_blank" rel="noreferrer">Listen on Spotify <Glyph name="out" /></a>
-          <a href={SITE.socials.apple} target="_blank" rel="noreferrer">Listen on Apple Music <Glyph name="out" /></a>
+          <a href={SITE.socials.apple} target="_blank" rel="noreferrer">Listen on Apple Podcasts <Glyph name="out" /></a>
           {dropdown("Resources")}
           <Link href="/support" aria-current={path === "/support" ? "page" : undefined}>Support</Link>
           <Link href="/contact" className="nav-contact" aria-current={path === "/contact" ? "page" : undefined}>Contact</Link>
